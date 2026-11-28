@@ -2,3 +2,12 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
+outputs/
+data/
+*.npz
+*.joblib
+*.pt
+*.pth
+*.db
+*.sqlite
+*.sqlite3
